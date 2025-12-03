@@ -1,0 +1,222 @@
+/*grijs #899CA0 en donkergroen #1C2B32*/
+
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal
+}
+
+.header-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 80px 0
+}
+
+button {
+    margin-left: -6px
+}
+
+.login-form input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px;
+    border-radius: 8px 0 0 8px;
+    width: 320px
+
+}
+
+.login-form button {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid;
+    border-radius: 0 8px 8px 0;
+    width: 320px;
+    display: inline-block;
+}
+
+header {
+    background-image: url("../assets/images/mountains.jpg");
+    background-size: cover;
+    background-position: center;
+}
+main {max-width : 1000px;
+margin: 0 auto;
+padding: 40px 20px}
+
+.support img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+a {
+    color: #899CA0;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+button {
+    background-color: #1C2B32; /* donkergroen */
+    color: white;
+    padding: 12px 28px;        /* comfortabele padding */
+    border: none;
+    border-radius: 16px;        /* afgeronde hoeken */
+    font-size: 16px;
+    font-weight: 500;          /* zodat tekst mooi leesbaar is */
+    cursor: pointer;
+    display: inline-block;
+    white-space: nowrap;       /* knoptekst blijft op één regel */
+}
+/* FAQ BLOCKS */
+.faq details {
+    background-color: #ffffff;                /* wit vlak */
+    padding: 20px 24px;                       /* ruimte binnenin */
+    border-radius: 8px;                       /* afgeronde hoeken */
+    margin-bottom: 20px;                      /* ruimte tussen blokken */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);  /* zachte schaduw */
+    cursor: pointer;                          /* handje bij hover */
+}
+
+/* TITEL VAN ELKE VRAAG (summary) */
+.faq summary {
+    font-weight: 500;
+    font-size: 18px;
+    color: #1C2B32;                           /* donkergroen uit de opdracht */
+    list-style: none;                         /* haalt standaard pijltje weg (optioneel) */
+}
+
+/* ANTWOORD-TEKST */
+.faq details p {
+    margin-top: 12px;
+    color: #535865;                            /* tekstkleur uit de opdracht */
+    line-height: 1.6;
+    font-size: 16px;
+}
+.faq details {
+    cursor: pointer;
+}
+.review {
+    background-color: #ffffff;                     /* wit vlak */
+    padding: 24px;                                 /* ruimte binnenin */
+    margin-bottom: 40px;                           /* ruimte tussen de blokken */
+    border-radius: 8px;                            /* afgeronde hoeken */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);     /* zachte schaduw */
+    width: 100%;                                   /* vult de main-breedte */
+    box-sizing: border-box;                        /* padding telt mee in breedte */
+}
+
+.author img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+}
+
+.author img {
+    display: inline-block;
+}
+
+.author {
+    margin-top: 20px;
+}
+
+.author img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;       /* cirkel */
+    display: inline-block;    /* naast elkaar */
+}
+
+.author span {
+    display: inline-block; /* naast elkaar */
+    vertical-align: text-top; /* netjes uitlijnen */
+    margin-left: 12px; /* ruimte naast foto */
+    font-weight: 500;
+    color: #1C2B32;
+}
+
+    .review {
+        position: relative; /* nodig voor absolute positioning */
+        padding-left: 48px; /* ruimte zodat quote niet over de tekst valt */
+    }
+
+    .quote-icon {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        width: 24px; /* grootte van het icoon */
+
+    }
+.site-footer {
+    background-color: #1C2B32;
+    color: white;
+    text-align: center;
+    padding: 24px 0;
+    margin-top: 60px;
+    font-size: 15px;
+}
+
+
+
+
+
+
+
+/*////////////////////////////////////////////////////////////////////////
+Table of Contents:
+    1. Global Styles
+    2. Typografie
+    3. Areas
+        3.1 Header
+        3.2 Testimonial
+        3.3 Support
+        3.4 Faq
+        3.5 Footer
+////////////////////////////////////////////////////////////////////////*/
+
+
+/*////////////////////////
+    1. Global Styles
+////////////////////////*/
+
+
+/*////////////////////////
+    2. Typography
+////////////////////////*/
+
+
+/*////////////////////////
+    3. Areas
+////////////////////////*/
+
+
+/*///////////// 3.1 Header /////////////*/
+
+
+/*///////////// 3.2 Testimonial /////////////*/
+
+
+/*///////////// 3.3 Support /////////////*/
+
+
+/*///////////// 3.4 Faq /////////////*/
+
+
+/*///////////// 3.5 Footer /////////////*/
